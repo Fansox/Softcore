@@ -1,0 +1,4 @@
+tenant_id,event_time_utc,vehicle_plate,vehicle_external_key,odometer_km
+softcore,2026-01-08T07:00:00Z,TN123AA,,124505.2
+softcore,2026-01-08T07:00:00Z,PD456BB,,99870.5
+softcore,2026-01-08T10:00:00Z,TN123AA,,124560.8

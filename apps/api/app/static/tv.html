@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Softcore TV</title><style>body{font-family:Arial;margin:16px}.view{display:none}.active{display:block}</style></head>
+<body>
+<h1>Softcore Fleet TV</h1>
+<div id="overview" class="view active"></div>
+<div id="revenue" class="view"></div>
+<div id="alerts" class="view"></div>
+<script>
+let idx=0; const ids=['overview','revenue','alerts'];
+function rotate(){ if(!new URLSearchParams(location.search).get('rotate')) return; ids.forEach((id,i)=>document.getElementById(id).className='view'+(i===idx?' active':'')); idx=(idx+1)%ids.length; }
+async function load(){ const res=await fetch('/v1/tv/summary'); const d=await res.json();
+ document.getElementById('overview').innerHTML='<h2>Overview</h2><pre>'+JSON.stringify({active_drivers_now:d.active_drivers_now,fuel_spend_eur:d.fuel_spend_eur},null,2)+'</pre>';
+ document.getElementById('revenue').innerHTML='<h2>Revenue</h2><pre>'+JSON.stringify(d.revenue_by_city,null,2)+'</pre>';
+ document.getElementById('alerts').innerHTML='<h2>Alerts & Freshness</h2><pre>'+JSON.stringify(d.freshness,null,2)+'</pre>'; }
+load(); setInterval(load,60000); setInterval(rotate,12000);
+</script>
+</body></html>

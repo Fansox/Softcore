@@ -1,0 +1,3 @@
+tenant_id,tx_id,event_time_utc,card_id,driver_display_name,driver_external_key,station_branch,amount_eur,liters
+softcore,f1,2026-01-08T07:30:00Z,CARD-100,Marek Novak,,Trenčín Juh,58.4,
+softcore,f2,2026-01-08T09:20:00Z,CARD-200,Peter Hrasko,,Prievidza Centrum,49.9,31.2

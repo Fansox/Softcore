@@ -1,0 +1,13 @@
+{
+  "rides": [
+    {"tenant_id":"softcore","source_event_id":"r1","event_time_utc":"2026-01-08T07:00:00Z","driver_display_name":"Marek Novak","vehicle_plate":"TN123AA","city":"Trenčín","ride_revenue_gross_eur":12.5,"raw_external_ids":{"ride_id":"r1"}},
+    {"tenant_id":"softcore","source_event_id":"r2","event_time_utc":"2026-01-08T08:15:00Z","driver_display_name":"Peter Hrasko","vehicle_plate":"PD456BB","city":"Prievidza","ride_revenue_gross_eur":14.3,"raw_external_ids":{"ride_id":"r2"}},
+    {"tenant_id":"softcore","source_event_id":"r3","event_time_utc":"2026-01-08T09:00:00Z","driver_display_name":"Jana Kralova","vehicle_plate":"TN123AA","city":"Trenčín","ride_revenue_gross_eur":11.0,"raw_external_ids":{"ride_id":"r3"}}
+  ],
+  "sessions": [
+    {"tenant_id":"softcore","session_id":"s1","event_type":"online","event_time_utc":"2026-01-08T06:30:00Z","driver_display_name":"Marek Novak","vehicle_plate":"TN123AA","city":"Trenčín"},
+    {"tenant_id":"softcore","session_id":"s2","event_type":"offline","event_time_utc":"2026-01-08T08:40:00Z","driver_display_name":"Marek Novak","vehicle_plate":"TN123AA","city":"Trenčín"},
+    {"tenant_id":"softcore","session_id":"s3","event_type":"online","event_time_utc":"2026-01-08T08:45:00Z","driver_display_name":"Jana Kralova","vehicle_plate":"TN123AA","city":"Trenčín"},
+    {"tenant_id":"softcore","session_id":"s4","event_type":"offline","event_time_utc":"2026-01-08T11:00:00Z","driver_display_name":"Jana Kralova","vehicle_plate":"TN123AA","city":"Trenčín"}
+  ]
+}

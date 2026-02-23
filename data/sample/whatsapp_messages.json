@@ -1,0 +1,4 @@
+[
+  {"tenant_id":"softcore","message_id":"w1","event_time_utc":"2026-01-08T08:00:00Z","sender":"+421900111222","text":"Urgent servis needed for TN123AA"},
+  {"tenant_id":"softcore","message_id":"w2","event_time_utc":"2026-01-08T09:10:00Z","sender":"+421900333444","text":"Lost item report"}
+]
